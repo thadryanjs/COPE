@@ -1,0 +1,3 @@
+# COPE
+
+Project description placeholder.
